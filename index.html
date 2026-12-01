@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MIAGE Compass</title>
+  <title data-i18n="accueil.titre_page">MIAGE Compass</title>
   <meta name="description" content="Dates de candidature, guide et FAQ pour candidater dans les MIAGE de France.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+  <a class="lien-evitement" href="#contenu" data-i18n="commun.lien_evitement">Aller au contenu</a>
   <header>
     <a class="logo" href="index.html">MIAGE <span>Compass</span></a>
+    <button class="langue-bouton" type="button" lang="en" data-i18n="commun.langue_bouton" data-i18n-label="commun.langue_libelle" aria-label="English version">EN</button>
     <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">☰</button>
-    <nav id="menu-principal" aria-label="Menu principal">
+    <nav id="menu-principal" aria-label="Menu principal" data-i18n-label="commun.menu_principal">
       <ul>
-        <li><a href="pages/calendrier.html">Calendrier</a></li>
-        <li><a href="pages/guide.html">Guide</a></li>
-        <li><a href="pages/faq.html">FAQ</a></li>
-        <li><a href="pages/miages.html">Les MIAGE</a></li>
-        <li><a href="pages/a-propos.html">À propos</a></li>
+        <li><a href="pages/calendrier.html" data-i18n="menu.calendrier">Calendrier</a></li>
+        <li><a href="pages/guide.html" data-i18n="menu.guide">Guide</a></li>
+        <li><a href="pages/faq.html" data-i18n="menu.faq">FAQ</a></li>
+        <li><a href="pages/miages.html" data-i18n="menu.miages">Les MIAGE</a></li>
+        <li><a href="pages/a-propos.html" data-i18n="menu.a_propos">À propos</a></li>
       </ul>
     </nav>
   </header>
@@ -34,46 +35,47 @@
           <path d="M138 124c-8-110 78-174 186-172s178 86 168 184-92 164-198 162-148-72-156-174z"/>
         </g>
       </svg>
-      <h1>Candidater en MIAGE, partout en France</h1>
-      <p>Les dates de candidature, les démarches et les réponses à vos questions, réunies au même endroit.</p>
+      <h1 data-i18n="accueil.titre">Candidater en MIAGE, partout en France</h1>
+      <p data-i18n="accueil.intro">Les dates de candidature, les démarches et les réponses à vos questions, réunies au même endroit.</p>
       <div class="hero-actions">
-        <a class="btn" href="pages/calendrier.html">Voir le calendrier</a>
-        <a class="btn btn-secondary" href="pages/guide.html">Lire le guide</a>
+        <a class="btn" href="pages/calendrier.html" data-i18n="accueil.btn_calendrier">Voir le calendrier</a>
+        <a class="btn btn-secondary" href="pages/guide.html" data-i18n="accueil.btn_guide">Lire le guide</a>
       </div>
     </section>
 
-    <section class="acces-rapide" aria-label="Accès rapide">
+    <section class="acces-rapide" aria-label="Accès rapide" data-i18n-label="accueil.acces_rapide">
       <article class="carte">
-        <h2><a href="pages/calendrier.html">Calendrier</a></h2>
-        <p>Les dates d'ouverture et de clôture des candidatures, MIAGE par MIAGE, en L3, en M1 et en alternance.</p>
+        <h2><a href="pages/calendrier.html" data-i18n="accueil.carte_calendrier_titre">Calendrier</a></h2>
+        <p data-i18n="accueil.carte_calendrier_texte">Les dates d'ouverture et de clôture des candidatures, MIAGE par MIAGE, en L3, en M1 et en alternance.</p>
       </article>
       <article class="carte">
-        <h2><a href="pages/guide.html">Guide du candidat</a></h2>
-        <p>Les voies d'accès, les plateformes de candidature, l'alternance et les démarches pour les étudiants étrangers.</p>
+        <h2><a href="pages/guide.html" data-i18n="accueil.carte_guide_titre">Guide du candidat</a></h2>
+        <p data-i18n="accueil.carte_guide_texte">Les voies d'accès, les plateformes de candidature, l'alternance et les démarches pour les étudiants étrangers.</p>
       </article>
       <article class="carte">
-        <h2><a href="pages/faq.html">FAQ</a></h2>
-        <p>Les réponses aux questions que se posent vraiment les candidats.</p>
+        <h2><a href="pages/faq.html" data-i18n="accueil.carte_faq_titre">FAQ</a></h2>
+        <p data-i18n="accueil.carte_faq_texte">Les réponses aux questions que se posent vraiment les candidats.</p>
       </article>
     </section>
 
     <section class="bandeau">
-      <h2>Les MIAGE de France</h2>
-      <p>Retrouvez toutes les MIAGE et leurs sites officiels. <a href="pages/miages.html">Voir la liste</a></p>
+      <h2 data-i18n="accueil.bandeau_miages_titre">Les MIAGE de France</h2>
+      <p><span data-i18n="accueil.bandeau_miages_texte">Retrouvez toutes les MIAGE et leurs sites officiels.</span> <a href="pages/miages.html" data-i18n="accueil.bandeau_miages_lien">Voir la liste</a></p>
     </section>
 
     <section class="bandeau">
-      <h2>Des informations vérifiées</h2>
-      <p>Chaque date est accompagnée de sa source officielle et de la date à laquelle nous l'avons vérifiée.</p>
+      <h2 data-i18n="accueil.bandeau_verifie_titre">Des informations vérifiées</h2>
+      <p data-i18n="accueil.bandeau_verifie_texte">Chaque date est accompagnée de sa source officielle et de la date à laquelle nous l'avons vérifiée.</p>
     </section>
   </main>
   <footer>
     <div class="pied-liens">
-      <p><a href="pages/mentions-legales.html">Mentions légales et RGPD</a></p>
-      <p>Partenaires : MIAGE Connection · AML</p>
+      <p><a href="pages/mentions-legales.html" data-i18n="pied.mentions">Mentions légales et RGPD</a></p>
+      <p data-i18n="pied.partenaires">Partenaires : MIAGE Connection · AML</p>
     </div>
-    <p class="pied-projet">Projet étudiant du Master MIAGE de l'Université de Lille</p>
+    <p class="pied-projet" data-i18n="pied.projet">Projet étudiant du Master MIAGE de l'Université de Lille</p>
   </footer>
+  <script src="js/i18n.js"></script>
   <script src="js/menu.js"></script>
 </body>
 </html>
