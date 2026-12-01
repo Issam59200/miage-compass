@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-version-en="faq-en.html">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,8 +16,8 @@
     <nav id="menu-principal" aria-label="Menu principal" data-i18n-label="commun.menu_principal">
       <ul>
         <li><a href="calendrier.html" data-i18n="menu.calendrier">Calendrier</a></li>
-        <li><a href="guide.html" data-i18n="menu.guide">Guide</a></li>
-        <li><a href="faq.html" aria-current="page" data-i18n="menu.faq">FAQ</a></li>
+        <li><a href="guide.html" data-href-en="guide-en.html" data-i18n="menu.guide">Guide</a></li>
+        <li><a href="faq.html" data-href-en="faq-en.html" aria-current="page" data-i18n="menu.faq">FAQ</a></li>
         <li><a href="miages.html" data-i18n="menu.miages">Les MIAGE</a></li>
         <li><a href="a-propos.html" data-i18n="menu.a_propos">À propos</a></li>
       </ul>
@@ -25,6 +25,85 @@
   </header>
   <main id="contenu">
     <h1 data-i18n="pages.faq_titre">Questions fréquentes</h1>
+    <p class="chapeau">Les réponses courtes aux questions que se posent les candidats. Pour aller plus loin, lisez le <a href="guide.html" data-href-en="guide-en.html">guide du candidat</a>.</p>
+
+    <section class="faq-theme" aria-labelledby="faq-miage">
+      <h2 id="faq-miage">La MIAGE</h2>
+      <details>
+        <summary>C'est quoi, la MIAGE ?</summary>
+        <p>MIAGE signifie Méthodes informatiques appliquées à la gestion des entreprises. C'est une formation universitaire de bac+3 à bac+5 qui associe l'informatique et la gestion.</p>
+      </details>
+      <details>
+        <summary>Combien y a-t-il de MIAGE en France ?</summary>
+        <p>La MIAGE est proposée dans 21 universités, en métropole et en outre-mer (Antilles, Nouvelle-Calédonie). Retrouvez-les dans la page <a href="miages.html">Les MIAGE de France</a>.</p>
+      </details>
+      <details>
+        <summary>Qu'est-ce que MIAGE Connection ?</summary>
+        <p>C'est la fédération nationale qui regroupe les associations étudiantes, les associations d'anciens diplômés et les Junior-Entreprises des MIAGE.</p>
+      </details>
+    </section>
+
+    <section class="faq-theme" aria-labelledby="faq-candidature">
+      <h2 id="faq-candidature">Candidater</h2>
+      <details>
+        <summary>Quand ouvrent les candidatures en M1 ?</summary>
+        <p>En M1, tout passe par la plateforme nationale Mon Master. Le calendrier 2027 n'est pas encore publié. En 2026, les candidatures étaient ouvertes du 17 février au 16 mars. Surveillez <a href="https://www.monmaster.gouv.fr/">monmaster.gouv.fr</a> et notre <a href="calendrier.html">calendrier</a>.</p>
+      </details>
+      <details>
+        <summary>Combien de formations puis-je demander sur Mon Master ?</summary>
+        <p>En 2026, chaque candidat pouvait faire 15 vœux hors alternance et 15 vœux en alternance. Vérifiez les règles de l'année en cours sur Mon Master.</p>
+      </details>
+      <details>
+        <summary>Comment candidater en L3 ?</summary>
+        <p>Directement auprès de l'université, le plus souvent sur la plateforme eCandidat. Chaque université a ses propres dates : regardez la page officielle de la formation.</p>
+      </details>
+      <details>
+        <summary>Je n'ai pas fait de L2 informatique, puis-je candidater ?</summary>
+        <p>Oui, la plupart des MIAGE étudient les dossiers d'autres parcours. L'accès est parfois de droit après une L2 précise de la même université ; sinon, c'est une commission qui examine votre dossier.</p>
+      </details>
+      <details>
+        <summary>Quels documents faut-il préparer ?</summary>
+        <p>Chaque formation précise les pièces demandées sur sa page Mon Master ou eCandidat. On retrouve souvent : relevés de notes, CV, lettre de motivation et copie des diplômes.</p>
+      </details>
+    </section>
+
+    <section class="faq-theme" aria-labelledby="faq-alternance">
+      <h2 id="faq-alternance">L'alternance</h2>
+      <details>
+        <summary>Dois-je avoir trouvé une entreprise avant de candidater ?</summary>
+        <p>Non. En 2026, sur Mon Master, une formation en alternance pouvait vous placer « en recherche de contrat ». Votre admission devient définitive quand vous signez votre contrat avec une entreprise. Commencez à chercher tôt.</p>
+      </details>
+      <details>
+        <summary>Quel est le rythme entre l'université et l'entreprise ?</summary>
+        <p>Il dépend de la MIAGE : par exemple 2 jours / 3 jours à Lille, 1 semaine / 1 semaine à Amiens, 4 semaines / 4 semaines à Nancy.</p>
+      </details>
+      <details>
+        <summary>Qui paie la formation en alternance ?</summary>
+        <p>En apprentissage, vous ne payez pas les frais de formation, et vous êtes salarié et rémunéré par l'entreprise.</p>
+      </details>
+    </section>
+
+    <section class="faq-theme" aria-labelledby="faq-etrangers">
+      <h2 id="faq-etrangers">Étudiants étrangers</h2>
+      <details>
+        <summary>Je suis étudiant étranger : quelle plateforme utiliser ?</summary>
+        <p>Cela dépend de votre nationalité et de votre pays de résidence. Si vous résidez dans un pays concerné par la procédure « Études en France », passez par <a href="https://www.campusfrance.org/fr/candidature-procedure-etudes-en-france">Campus France</a>. Les ressortissants de l'Espace économique européen, d'Andorre, de Suisse et de Monaco candidatent comme les étudiants français. Le détail est dans le <a href="guide.html#etrangers" data-href-en="guide-en.html#etrangers">guide</a>.</p>
+      </details>
+    </section>
+
+    <section class="faq-theme" aria-labelledby="faq-site">
+      <h2 id="faq-site">Ce site</h2>
+      <details>
+        <summary>D'où viennent les informations ?</summary>
+        <p>Des sites officiels des universités, de la plateforme Mon Master, de Campus France et de la liste du réseau MIAGE. Chaque information indique sa source et la date à laquelle nous l'avons vérifiée.</p>
+      </details>
+      <details>
+        <summary>Pourquoi certaines dates sont « à venir » ?</summary>
+        <p>Parce que l'université ne les a pas encore publiées. Nous préférons ne rien afficher plutôt qu'une date inventée.</p>
+      </details>
+    </section>
+
+    <p class="source-texte">Informations <span class="badge-verifie">vérifiées le 01/12/2026</span></p>
   </main>
   <footer>
     <div class="pied-liens">
