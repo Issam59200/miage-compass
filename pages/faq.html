@@ -3,35 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ | MIAGE Compass</title>
+  <title data-i18n="pages.faq_titre_page">FAQ | MIAGE Compass</title>
   <meta name="description" content="Les réponses aux questions des candidats en MIAGE.">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+  <a class="lien-evitement" href="#contenu" data-i18n="commun.lien_evitement">Aller au contenu</a>
   <header>
     <a class="logo" href="../index.html">MIAGE <span>Compass</span></a>
+    <button class="langue-bouton" type="button" lang="en" data-i18n="commun.langue_bouton" data-i18n-label="commun.langue_libelle" aria-label="English version">EN</button>
     <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">☰</button>
-    <nav id="menu-principal" aria-label="Menu principal">
+    <nav id="menu-principal" aria-label="Menu principal" data-i18n-label="commun.menu_principal">
       <ul>
-        <li><a href="calendrier.html">Calendrier</a></li>
-        <li><a href="guide.html">Guide</a></li>
-        <li><a href="faq.html" aria-current="page">FAQ</a></li>
-        <li><a href="miages.html">Les MIAGE</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="calendrier.html" data-i18n="menu.calendrier">Calendrier</a></li>
+        <li><a href="guide.html" data-i18n="menu.guide">Guide</a></li>
+        <li><a href="faq.html" aria-current="page" data-i18n="menu.faq">FAQ</a></li>
+        <li><a href="miages.html" data-i18n="menu.miages">Les MIAGE</a></li>
+        <li><a href="a-propos.html" data-i18n="menu.a_propos">À propos</a></li>
       </ul>
     </nav>
   </header>
   <main id="contenu">
-    <h1>Questions fréquentes</h1>
+    <h1 data-i18n="pages.faq_titre">Questions fréquentes</h1>
   </main>
   <footer>
     <div class="pied-liens">
-      <p><a href="mentions-legales.html">Mentions légales et RGPD</a></p>
-      <p>Partenaires : MIAGE Connection · AML</p>
+      <p><a href="mentions-legales.html" data-i18n="pied.mentions">Mentions légales et RGPD</a></p>
+      <p data-i18n="pied.partenaires">Partenaires : MIAGE Connection · AML</p>
     </div>
-    <p class="pied-projet">Projet étudiant du Master MIAGE de l'Université de Lille</p>
+    <p class="pied-projet" data-i18n="pied.projet">Projet étudiant du Master MIAGE de l'Université de Lille</p>
   </footer>
+  <script src="../js/i18n.js"></script>
   <script src="../js/menu.js"></script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+{
+  "commun": {
+    "lien_evitement": "Skip to content",
+    "menu_ouvrir": "Open the menu",
+    "menu_fermer": "Close the menu",
+    "menu_principal": "Main menu",
+    "langue_bouton": "FR",
+    "langue_libelle": "Version française"
+  },
+  "menu": {
+    "calendrier": "Calendar",
+    "guide": "Guide",
+    "faq": "FAQ",
+    "miages": "The MIAGEs",
+    "a_propos": "About"
+  },
+  "pied": {
+    "mentions": "Legal notice and GDPR",
+    "partenaires": "Partners: MIAGE Connection · AML",
+    "projet": "Student project from the MIAGE Master's degree, University of Lille"
+  },
+  "accueil": {
+    "titre_page": "MIAGE Compass",
+    "titre": "Apply to a MIAGE, anywhere in France",
+    "intro": "Application dates, procedures and answers to your questions, all in one place.",
+    "btn_calendrier": "See the calendar",
+    "btn_guide": "Read the guide",
+    "acces_rapide": "Quick access",
+    "carte_calendrier_titre": "Calendar",
+    "carte_calendrier_texte": "Application opening and closing dates, MIAGE by MIAGE, for L3, M1 and work-study programmes.",
+    "carte_guide_titre": "Applicant's guide",
+    "carte_guide_texte": "Admission routes, application platforms, work-study programmes and procedures for international students.",
+    "carte_faq_titre": "FAQ",
+    "carte_faq_texte": "Answers to the questions applicants really ask.",
+    "bandeau_miages_titre": "The MIAGEs of France",
+    "bandeau_miages_texte": "Find every MIAGE and its official website.",
+    "bandeau_miages_lien": "See the list",
+    "bandeau_verifie_titre": "Verified information",
+    "bandeau_verifie_texte": "Every date comes with its official source and the date we last checked it."
+  },
+  "pages": {
+    "calendrier_titre_page": "Application calendar | MIAGE Compass",
+    "calendrier_titre": "Application calendar",
+    "guide_titre_page": "Applicant's guide | MIAGE Compass",
+    "guide_titre": "Applicant's guide",
+    "faq_titre_page": "FAQ | MIAGE Compass",
+    "faq_titre": "Frequently asked questions",
+    "miages_titre_page": "The MIAGEs of France | MIAGE Compass",
+    "miages_titre": "The MIAGEs of France",
+    "a_propos_titre_page": "About | MIAGE Compass",
+    "a_propos_titre": "About MIAGE Compass",
+    "mentions_titre_page": "Legal notice | MIAGE Compass",
+    "mentions_titre": "Legal notice"
+  }
+}
