@@ -25,6 +25,71 @@
   </header>
   <main id="contenu">
     <h1 data-i18n="pages.calendrier_titre">Calendrier des candidatures</h1>
+    <p class="chapeau" data-i18n="calendrier.intro">Les dates de candidature de chaque MIAGE, en L3 et en M1, en formation initiale et en alternance. Chaque ligne renvoie vers la page officielle de la formation.</p>
+
+    <aside class="encadre" aria-labelledby="monmaster-titre">
+      <h2 id="monmaster-titre" data-i18n="calendrier.monmaster_titre">Master 1 : tout passe par Mon Master</h2>
+      <p data-i18n="calendrier.monmaster_texte">Les candidatures en M1 se font sur la plateforme nationale Mon Master, avec un calendrier commun à toutes les universités. Le calendrier 2027 n'est pas encore publié. Pour repère, en 2026, les candidatures étaient ouvertes du 17 février au 16 mars.</p>
+      <p><a href="https://www.monmaster.gouv.fr/" data-i18n="calendrier.monmaster_lien">Aller sur monmaster.gouv.fr</a></p>
+    </aside>
+
+    <form class="filtres" id="filtres" aria-labelledby="filtres-titre">
+      <h2 id="filtres-titre" class="visuellement-cache" data-i18n="calendrier.filtres_titre">Filtrer les candidatures</h2>
+      <div class="filtre">
+        <label for="filtre-niveau" data-i18n="calendrier.niveau">Niveau</label>
+        <select id="filtre-niveau" name="niveau">
+          <option value="" data-i18n="calendrier.tous">Tous</option>
+          <option value="L3">L3</option>
+          <option value="M1">M1</option>
+        </select>
+      </div>
+      <div class="filtre">
+        <label for="filtre-voie" data-i18n="calendrier.voie">Voie</label>
+        <select id="filtre-voie" name="voie">
+          <option value="" data-i18n="calendrier.toutes">Toutes</option>
+          <option value="initiale" data-i18n="calendrier.initiale">Initiale</option>
+          <option value="alternance" data-i18n="calendrier.alternance">Alternance</option>
+        </select>
+      </div>
+      <div class="filtre">
+        <label for="filtre-ville" data-i18n="calendrier.ville">Ville</label>
+        <select id="filtre-ville" name="ville">
+          <option value="" data-i18n="calendrier.toutes">Toutes</option>
+        </select>
+      </div>
+      <div class="filtre filtre-recherche">
+        <label for="filtre-recherche" data-i18n="calendrier.recherche">Rechercher</label>
+        <input id="filtre-recherche" name="recherche" type="search" autocomplete="off">
+      </div>
+      <div class="filtre filtre-case">
+        <input id="filtre-ouvert" name="ouvert" type="checkbox">
+        <label for="filtre-ouvert" data-i18n="calendrier.ouvert">Ouvert maintenant</label>
+      </div>
+    </form>
+
+    <p class="resultats" id="resultats" aria-live="polite"></p>
+
+    <div class="tableau-conteneur">
+      <table class="tableau-calendrier">
+        <caption class="visuellement-cache" data-i18n="calendrier.legende">Dates de candidature par MIAGE, niveau et voie</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="calendrier.col_miage">MIAGE</th>
+            <th scope="col" data-i18n="calendrier.col_niveau">Niveau</th>
+            <th scope="col" data-i18n="calendrier.col_voie">Voie</th>
+            <th scope="col" data-i18n="calendrier.col_ouverture">Ouverture</th>
+            <th scope="col" data-i18n="calendrier.col_cloture">Clôture</th>
+            <th scope="col" data-i18n="calendrier.col_lien">Lien officiel</th>
+            <th scope="col" data-i18n="calendrier.col_verifie">Vérifié</th>
+          </tr>
+        </thead>
+        <tbody id="lignes-calendrier">
+          <tr><td colspan="7" data-i18n="calendrier.chargement">Chargement des données…</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="legende" data-i18n="calendrier.note">« À venir » : la date n'est pas encore publiée par l'université. « Vérifié le » : date à laquelle nous avons contrôlé l'information auprès de sa source.</p>
   </main>
   <footer>
     <div class="pied-liens">
@@ -35,5 +100,6 @@
   </footer>
   <script src="../js/i18n.js"></script>
   <script src="../js/menu.js"></script>
+  <script src="../js/calendrier.js"></script>
 </body>
 </html>
