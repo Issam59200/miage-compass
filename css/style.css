@@ -390,3 +390,240 @@ footer p {
     padding: 2.25rem var(--espace);
   }
 }
+
+/* ------------------------------------------------------------------
+   Éléments communs aux pages de contenu
+   ------------------------------------------------------------------ */
+
+/* Texte réservé aux lecteurs d'écran */
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.chapeau {
+  max-width: 70ch;
+  margin: 0 0 1.5rem;
+  color: var(--couleur-texte-doux);
+  font-size: 1.05rem;
+}
+
+/* Encadré d'information (ex. Mon Master) */
+.encadre {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--rayon);
+  background: var(--couleur-fond-alt);
+}
+
+.encadre h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+
+.encadre p {
+  max-width: 75ch;
+  margin: 0 0 0.5rem;
+}
+
+.encadre p:last-child {
+  margin-bottom: 0;
+}
+
+/* ------------------------------------------------------------------
+   Calendrier
+   ------------------------------------------------------------------ */
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  background: var(--couleur-carte);
+}
+
+.filtre {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.filtre label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.filtre select,
+.filtre input[type="search"] {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--couleur-texte-doux);
+  border-radius: 6px;
+  background: var(--couleur-carte);
+  color: var(--couleur-texte);
+  font: inherit;
+}
+
+.filtre-recherche {
+  flex: 1 1 14rem;
+}
+
+.filtre-case {
+  flex-direction: row;
+  align-items: center;
+  min-height: 2.5rem;
+}
+
+.filtre-case input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--couleur-principale);
+}
+
+.filtre-case label {
+  font-size: 0.95rem;
+}
+
+.resultats {
+  margin: 0 0 0.5rem;
+  color: var(--couleur-texte-doux);
+  font-size: 0.9rem;
+}
+
+.tableau-conteneur {
+  overflow-x: auto;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  background: var(--couleur-carte);
+}
+
+.tableau-calendrier {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableau-calendrier th,
+.tableau-calendrier td {
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid var(--couleur-bordure);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tableau-calendrier thead th {
+  background: var(--couleur-fond-alt);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.tableau-calendrier tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.tableau-calendrier .universite,
+.tableau-calendrier .cfa,
+.tableau-calendrier .source {
+  display: block;
+  color: var(--couleur-texte-doux);
+  font-size: 0.82rem;
+}
+
+.date-inconnue {
+  color: var(--couleur-texte-doux);
+  font-style: italic;
+}
+
+.badge-verifie {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--couleur-corail-doux);
+  color: var(--couleur-corail-texte);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.aucun-resultat {
+  padding: 1.5rem;
+  color: var(--couleur-texte-doux);
+  text-align: center;
+}
+
+.legende {
+  max-width: 75ch;
+  margin-top: 0.75rem;
+  color: var(--couleur-texte-doux);
+  font-size: 0.85rem;
+}
+
+/* Sur mobile, chaque ligne du tableau devient une carte */
+@media (max-width: 760px) {
+  .tableau-conteneur {
+    overflow: visible;
+    border: 0;
+    background: none;
+  }
+
+  .tableau-calendrier thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tableau-calendrier,
+  .tableau-calendrier tbody,
+  .tableau-calendrier tr,
+  .tableau-calendrier td {
+    display: block;
+  }
+
+  .tableau-calendrier tr {
+    margin-bottom: 0.75rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--rayon);
+    background: var(--couleur-carte);
+  }
+
+  .tableau-calendrier td {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.2rem 0;
+    border: 0;
+  }
+
+  /* Intitulé de la colonne devant chaque valeur */
+  .tableau-calendrier td[data-colonne]::before {
+    content: attr(data-colonne);
+    flex: 0 0 6.5rem;
+    color: var(--couleur-texte-doux);
+    font-size: 0.85rem;
+  }
+
+  .tableau-calendrier td.cellule-miage {
+    margin-bottom: 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  .tableau-calendrier td.cellule-miage::before {
+    content: none;
+  }
+
+  .tableau-calendrier td.date-inconnue::before {
+    font-style: normal;
+  }
+}
