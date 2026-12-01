@@ -24,6 +24,8 @@
 
   let langue = langueFixe || localStorage.getItem(CLE_STOCKAGE) || "fr";
   if (!LANGUES.includes(langue)) langue = "fr";
+  // Arriver sur une page anglaise (ex. par un lien partagé) choisit l'anglais
+  if (langueFixe) localStorage.setItem(CLE_STOCKAGE, langueFixe);
 
   let textes = {};
   const fichiers = {};
