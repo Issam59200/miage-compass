@@ -464,7 +464,7 @@ footer p {
 .filtre select,
 .filtre input[type="search"] {
   min-height: 2.5rem;
-  padding: 0.4rem 0.6rem;
+  padding: 0.5rem 0.75rem;
   border: 1px solid var(--couleur-texte-doux);
   border-radius: 6px;
   background: var(--couleur-carte);
@@ -546,7 +546,7 @@ footer p {
 
 .badge-verifie {
   display: inline-block;
-  padding: 0.1rem 0.55rem;
+  padding: 0.2rem 0.65rem;
   border-radius: 999px;
   background: var(--couleur-corail-doux);
   color: var(--couleur-corail-texte);
