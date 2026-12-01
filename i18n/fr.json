@@ -1,0 +1,55 @@
+{
+  "commun": {
+    "lien_evitement": "Aller au contenu",
+    "menu_ouvrir": "Ouvrir le menu",
+    "menu_fermer": "Fermer le menu",
+    "menu_principal": "Menu principal",
+    "langue_bouton": "EN",
+    "langue_libelle": "English version"
+  },
+  "menu": {
+    "calendrier": "Calendrier",
+    "guide": "Guide",
+    "faq": "FAQ",
+    "miages": "Les MIAGE",
+    "a_propos": "À propos"
+  },
+  "pied": {
+    "mentions": "Mentions légales et RGPD",
+    "partenaires": "Partenaires : MIAGE Connection · AML",
+    "projet": "Projet étudiant du Master MIAGE de l'Université de Lille"
+  },
+  "accueil": {
+    "titre_page": "MIAGE Compass",
+    "titre": "Candidater en MIAGE, partout en France",
+    "intro": "Les dates de candidature, les démarches et les réponses à vos questions, réunies au même endroit.",
+    "btn_calendrier": "Voir le calendrier",
+    "btn_guide": "Lire le guide",
+    "acces_rapide": "Accès rapide",
+    "carte_calendrier_titre": "Calendrier",
+    "carte_calendrier_texte": "Les dates d'ouverture et de clôture des candidatures, MIAGE par MIAGE, en L3, en M1 et en alternance.",
+    "carte_guide_titre": "Guide du candidat",
+    "carte_guide_texte": "Les voies d'accès, les plateformes de candidature, l'alternance et les démarches pour les étudiants étrangers.",
+    "carte_faq_titre": "FAQ",
+    "carte_faq_texte": "Les réponses aux questions que se posent vraiment les candidats.",
+    "bandeau_miages_titre": "Les MIAGE de France",
+    "bandeau_miages_texte": "Retrouvez toutes les MIAGE et leurs sites officiels.",
+    "bandeau_miages_lien": "Voir la liste",
+    "bandeau_verifie_titre": "Des informations vérifiées",
+    "bandeau_verifie_texte": "Chaque date est accompagnée de sa source officielle et de la date à laquelle nous l'avons vérifiée."
+  },
+  "pages": {
+    "calendrier_titre_page": "Calendrier des candidatures | MIAGE Compass",
+    "calendrier_titre": "Calendrier des candidatures",
+    "guide_titre_page": "Guide du candidat | MIAGE Compass",
+    "guide_titre": "Guide du candidat",
+    "faq_titre_page": "FAQ | MIAGE Compass",
+    "faq_titre": "Questions fréquentes",
+    "miages_titre_page": "Les MIAGE de France | MIAGE Compass",
+    "miages_titre": "Les MIAGE de France",
+    "a_propos_titre_page": "À propos | MIAGE Compass",
+    "a_propos_titre": "À propos de MIAGE Compass",
+    "mentions_titre_page": "Mentions légales | MIAGE Compass",
+    "mentions_titre": "Mentions légales"
+  }
+}
