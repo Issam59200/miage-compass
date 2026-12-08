@@ -25,6 +25,27 @@
   </header>
   <main id="contenu">
     <h1 data-i18n="pages.miages_titre">Les MIAGE de France</h1>
+    <p class="chapeau" data-i18n="miages.intro">Toutes les MIAGE du réseau national, avec leur université, les niveaux et les voies proposés, et le lien vers leur site officiel.</p>
+
+    <p class="encadre encadre-v1" data-i18n="miages.v1">Page en cours de développement (version 1) : la liste et le filtre fonctionnent, la présentation et les informations détaillées arrivent.</p>
+
+    <form class="filtres" id="filtres-miages" aria-labelledby="filtres-miages-titre">
+      <h2 id="filtres-miages-titre" class="visuellement-cache" data-i18n="miages.filtres_titre">Filtrer les MIAGE</h2>
+      <div class="filtre">
+        <label for="filtre-ville-miage" data-i18n="miages.ville">Ville</label>
+        <select id="filtre-ville-miage" name="ville">
+          <option value="" data-i18n="miages.toutes">Toutes</option>
+        </select>
+      </div>
+    </form>
+
+    <p class="resultats" id="resultats-miages" aria-live="polite"></p>
+
+    <ul class="liste-miages" id="liste-miages">
+      <li data-i18n="miages.chargement">Chargement de la liste…</li>
+    </ul>
+
+    <p class="legende"><span data-i18n="miages.annuaire">Liste établie à partir de l'annuaire officiel du réseau :</span> <a href="https://www.miage.fr/les-miage/">miage.fr</a></p>
   </main>
   <footer>
     <div class="pied-liens">

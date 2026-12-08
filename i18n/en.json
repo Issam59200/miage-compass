@@ -86,5 +86,14 @@
     "nouvel_onglet": "(new tab)",
     "verifie_le": "checked on {date}",
     "note": "“To be announced”: the university has not published the date yet. “Checked on”: the date we last verified the information with its source."
+  },
+  "miages": {
+    "intro": "Every MIAGE in the national network, with its university, the levels and tracks it offers, and a link to its official website.",
+    "v1": "Page under development (version 1): the list and the filter work; the layout and detailed information are on their way.",
+    "filtres_titre": "Filter the MIAGEs",
+    "ville": "City",
+    "toutes": "All",
+    "chargement": "Loading the list…",
+    "annuaire": "List based on the network's official directory:"
   }
 }
