@@ -86,5 +86,21 @@
     "nouvel_onglet": "(nouvel onglet)",
     "verifie_le": "vérifié le {date}",
     "note": "« À venir » : la date n'est pas encore publiée par l'université. « Vérifié le » : date à laquelle nous avons contrôlé l'information auprès de sa source."
+  },
+  "miages": {
+    "intro": "Toutes les MIAGE du réseau national, avec leur université, les niveaux et les voies proposés, et le lien vers leur site officiel.",
+    "v1": "Page en cours de développement (version 1) : la liste et le filtre fonctionnent, la présentation et les informations détaillées arrivent.",
+    "filtres_titre": "Filtrer les MIAGE",
+    "ville": "Ville",
+    "toutes": "Toutes",
+    "chargement": "Chargement de la liste…",
+    "annuaire": "Liste établie à partir de l'annuaire officiel du réseau :",
+    "niveaux": "Niveaux :",
+    "voies": "Voies :",
+    "site": "Site officiel",
+    "erreur": "La liste n'a pas pu être chargée. Réessayez plus tard.",
+    "resultats": "{n} MIAGE",
+    "resultat_un": "1 MIAGE",
+    "resultat_zero": "Aucune MIAGE"
   }
 }
