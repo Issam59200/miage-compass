@@ -780,3 +780,52 @@ footer p {
     position: static;
   }
 }
+
+.encadre-v1 {
+  background: var(--couleur-corail-doux);
+  font-size: 0.95rem;
+}
+
+.liste-miages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--espace);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carte-miage {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  background: var(--couleur-carte);
+}
+
+.carte-miage h2 {
+  margin: 0 0 0.2rem;
+  color: var(--couleur-principale);
+  font-size: 1.15rem;
+}
+
+.carte-miage p {
+  margin: 0 0 0.35rem;
+}
+
+.carte-miage .universite {
+  margin-bottom: 0.75rem;
+  color: var(--couleur-texte-doux);
+  font-size: 0.9rem;
+}
+
+.carte-miage .libelle {
+  font-weight: 600;
+}
+
+.carte-miage a {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-weight: 600;
+}
