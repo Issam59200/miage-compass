@@ -1,16 +1,26 @@
 // Page « Les MIAGE de France » : charge data/candidatures.json et affiche
-// une carte par MIAGE. Le fichier a une ligne par MIAGE, niveau et voie :
+// une carte par MIAGE, avec un filtre par ville. Le fichier a une ligne par MIAGE, niveau et voie :
 // on regroupe donc les lignes qui ont le même nom de MIAGE.
 
 (function () {
   const URL_DONNEES = "../data/candidatures.json";
 
   const liste = document.querySelector("#liste-miages");
+  const formulaire = document.querySelector("#filtres-miages");
+  const choixVille = document.querySelector("#filtre-ville-miage");
+  const resultats = document.querySelector("#resultats-miages");
 
   let miages = [];
 
-  function t(cle) {
-    return window.i18n ? window.i18n.t(cle) : cle;
+  // Texte traduit (voir js/i18n.js), avec remplacement de {n}
+  function t(cle, valeurs) {
+    let texte = window.i18n ? window.i18n.t(cle) : cle;
+    if (valeurs) {
+      Object.entries(valeurs).forEach(([nom, valeur]) => {
+        texte = texte.replace("{" + nom + "}", valeur);
+      });
+    }
+    return texte;
   }
 
   // Une ligne par niveau et par voie -> une seule entrée par MIAGE
@@ -75,8 +85,27 @@
     return li;
   }
 
+  // Une option par ville dans le menu « Ville », par ordre alphabétique
+  function remplirVilles() {
+    const villes = [...new Set(miages.map((miage) => miage.ville))].sort((a, b) => a.localeCompare(b, "fr"));
+    villes.forEach((ville) => {
+      const option = document.createElement("option");
+      option.value = ville;
+      option.textContent = ville;
+      choixVille.appendChild(option);
+    });
+  }
+
   function afficher() {
-    liste.replaceChildren(...miages.map(carte));
+    const ville = choixVille.value;
+    const affichees = ville ? miages.filter((miage) => miage.ville === ville) : miages;
+
+    // Compteur lu par les lecteurs d'écran (aria-live dans le HTML)
+    if (affichees.length === 0) resultats.textContent = t("miages.resultat_zero");
+    else if (affichees.length === 1) resultats.textContent = t("miages.resultat_un");
+    else resultats.textContent = t("miages.resultats", { n: affichees.length });
+
+    liste.replaceChildren(...affichees.map(carte));
   }
 
   function afficherErreur() {
@@ -102,9 +131,13 @@
       return;
     }
 
+    remplirVilles();
     afficher();
+
+    formulaire.addEventListener("input", afficher);
+    formulaire.addEventListener("submit", (evenement) => evenement.preventDefault());
     document.addEventListener("langue-changee", afficher);
   }
 
-  if (liste) demarrer();
+  if (liste && formulaire) demarrer();
 })();

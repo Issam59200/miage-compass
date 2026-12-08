@@ -98,6 +98,9 @@
     "niveaux": "Niveaux :",
     "voies": "Voies :",
     "site": "Site officiel",
-    "erreur": "La liste n'a pas pu être chargée. Réessayez plus tard."
+    "erreur": "La liste n'a pas pu être chargée. Réessayez plus tard.",
+    "resultats": "{n} MIAGE",
+    "resultat_un": "1 MIAGE",
+    "resultat_zero": "Aucune MIAGE"
   }
 }

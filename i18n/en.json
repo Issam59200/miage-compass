@@ -98,6 +98,9 @@
     "niveaux": "Levels:",
     "voies": "Tracks:",
     "site": "Official website",
-    "erreur": "The list could not be loaded. Please try again later."
+    "erreur": "The list could not be loaded. Please try again later.",
+    "resultats": "{n} MIAGEs",
+    "resultat_un": "1 MIAGE",
+    "resultat_zero": "No MIAGE"
   }
 }
