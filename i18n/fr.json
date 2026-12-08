@@ -94,6 +94,10 @@
     "ville": "Ville",
     "toutes": "Toutes",
     "chargement": "Chargement de la liste…",
-    "annuaire": "Liste établie à partir de l'annuaire officiel du réseau :"
+    "annuaire": "Liste établie à partir de l'annuaire officiel du réseau :",
+    "niveaux": "Niveaux :",
+    "voies": "Voies :",
+    "site": "Site officiel",
+    "erreur": "La liste n'a pas pu être chargée. Réessayez plus tard."
   }
 }

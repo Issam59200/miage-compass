@@ -94,6 +94,10 @@
     "ville": "City",
     "toutes": "All",
     "chargement": "Loading the list…",
-    "annuaire": "List based on the network's official directory:"
+    "annuaire": "List based on the network's official directory:",
+    "niveaux": "Levels:",
+    "voies": "Tracks:",
+    "site": "Official website",
+    "erreur": "The list could not be loaded. Please try again later."
   }
 }
