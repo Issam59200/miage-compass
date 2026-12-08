@@ -70,6 +70,20 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "amiens-l3-alternance",
+    "miage": "MIAGE Amiens",
+    "universite": "Université de Picardie Jules Verne",
+    "ville": "Amiens",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://miage-amiens.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "amiens-m1-initiale",
     "miage": "MIAGE Amiens",
     "universite": "Université de Picardie Jules Verne",
@@ -166,6 +180,20 @@
     "lien_officiel": "https://miage.emi.u-bordeaux.fr/",
     "source": "Liste officielle du réseau MIAGE (miage.fr)",
     "date_verification": "2026-12-01"
+  },
+  {
+    "id": "bordeaux-l3-alternance",
+    "miage": "MIAGE Bordeaux",
+    "universite": "Université de Bordeaux",
+    "ville": "Bordeaux",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://miage.emi.u-bordeaux.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "bordeaux-m1-initiale",
@@ -266,6 +294,20 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "lille-l3-alternance",
+    "miage": "MIAGE Lille",
+    "universite": "Université de Lille",
+    "ville": "Villeneuve-d'Ascq",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://sciences-technologies.univ-lille.fr/informatique/formation/master-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "lille-m1-initiale",
     "miage": "MIAGE Lille",
     "universite": "Université de Lille",
@@ -308,6 +350,20 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "lyon-m1-alternance",
+    "miage": "MIAGE Lyon",
+    "universite": "Université Claude Bernard Lyon 1",
+    "ville": "Lyon",
+    "niveau": "M1",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://miage.univ-lyon1.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "mulhouse-l3-initiale",
     "miage": "MIAGE Mulhouse",
     "universite": "Université de Haute-Alsace",
@@ -320,6 +376,20 @@
     "lien_officiel": "https://www.miage.fst.uha.fr/",
     "source": "Liste officielle du réseau MIAGE (miage.fr)",
     "date_verification": "2026-12-01"
+  },
+  {
+    "id": "mulhouse-l3-alternance",
+    "miage": "MIAGE Mulhouse",
+    "universite": "Université de Haute-Alsace",
+    "ville": "Mulhouse",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://www.miage.fst.uha.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "mulhouse-m1-initiale",
@@ -532,6 +602,20 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "orleans-l3-alternance",
+    "miage": "MIAGE Orléans",
+    "universite": "Université d'Orléans",
+    "ville": "Orléans",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://www.univ-orleans.fr/fr/sciences-techniques/formation/informatique/master-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "orleans-m1-initiale",
     "miage": "MIAGE Orléans",
     "universite": "Université d'Orléans",
@@ -630,6 +714,20 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "paris-cite-l3-alternance",
+    "miage": "MIAGE Paris Cité",
+    "universite": "Université Paris Cité",
+    "ville": "Paris",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://math-info.u-paris.fr/master-miage/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "paris-cite-m1-initiale",
     "miage": "MIAGE Paris Cité",
     "universite": "Université Paris Cité",
@@ -642,6 +740,20 @@
     "lien_officiel": "https://math-info.u-paris.fr/master-miage/",
     "source": "Liste officielle du réseau MIAGE (miage.fr)",
     "date_verification": "2026-12-01"
+  },
+  {
+    "id": "paris-cite-m1-alternance",
+    "miage": "MIAGE Paris Cité",
+    "universite": "Université Paris Cité",
+    "ville": "Paris",
+    "niveau": "M1",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://math-info.u-paris.fr/master-miage/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "paris-nanterre-l3-initiale",
@@ -826,6 +938,34 @@
     "date_verification": "2026-12-01"
   },
   {
+    "id": "paris-sorbonne-l3-alternance",
+    "miage": "MIAGE Paris Sorbonne",
+    "universite": "Université Paris 1 Panthéon-Sorbonne",
+    "ville": "Paris",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://miage.pantheonsorbonne.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
+    "id": "paris-sorbonne-m1-initiale",
+    "miage": "MIAGE Paris Sorbonne",
+    "universite": "Université Paris 1 Panthéon-Sorbonne",
+    "ville": "Paris",
+    "niveau": "M1",
+    "voie": "initiale",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://miage.pantheonsorbonne.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
+  },
+  {
     "id": "paris-sorbonne-m1-alternance",
     "miage": "MIAGE Paris Sorbonne",
     "universite": "Université Paris 1 Panthéon-Sorbonne",
@@ -852,6 +992,20 @@
     "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
     "source": "Liste officielle du réseau MIAGE (miage.fr)",
     "date_verification": "2026-12-01"
+  },
+  {
+    "id": "rennes-l3-alternance",
+    "miage": "MIAGE Rennes",
+    "universite": "Université de Rennes",
+    "ville": "Rennes",
+    "niveau": "L3",
+    "voie": "alternance",
+    "ouverture": null,
+    "cloture": null,
+    "cfa": null,
+    "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "rennes-m1-initiale",
