@@ -9,9 +9,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://formations.univ-amu.fr/ME5BIG.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage-aix-marseille.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "aix-marseille-l3-alternance",
@@ -23,9 +23,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://formations.univ-amu.fr/ME5BIG.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage-aix-marseille.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "aix-marseille-m1-initiale",
@@ -261,9 +261,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://formations.univ-grenoble-alpes.fr/fr/catalogue-2021/master-XB/master-methodes-informatiques-appliquees-a-la-gestion-des-entreprises-miage-KPWBYAF2.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://im2ag.univ-grenoble-alpes.fr/formation/offre-de-formation/master-miage/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "grenoble-m1-alternance",
@@ -275,9 +275,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://formations.univ-grenoble-alpes.fr/fr/catalogue-2021/master-XB/master-methodes-informatiques-appliquees-a-la-gestion-des-entreprises-miage-KPWBYAF2.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://im2ag.univ-grenoble-alpes.fr/formation/offre-de-formation/master-miage/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "lille-l3-initiale",
@@ -345,9 +345,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.univ-lyon1.fr/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://polytech.univ-lyon1.fr/formation/cycle-ingenieur/informatique/master-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "lyon-m1-alternance",
@@ -359,7 +359,7 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.univ-lyon1.fr/",
+    "lien_officiel": "https://polytech.univ-lyon1.fr/formation/cycle-ingenieur/informatique/master-miage",
     "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
     "date_verification": "2026-12-08"
   },
@@ -681,9 +681,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://dauphine.psl.eu/formations/licences/informatique-des-organisations/l3-methodes-informatiques-appliquees-pour-la-gestion-des-entreprises",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://dauphine.psl.eu/formations/masters/miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "paris-dauphine-m1-alternance",
@@ -695,9 +695,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://dauphine.psl.eu/formations/licences/informatique-des-organisations/l3-methodes-informatiques-appliquees-pour-la-gestion-des-entreprises",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://dauphine.psl.eu/formations/masters/miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "paris-cite-l3-initiale",
@@ -793,9 +793,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.parisnanterre.fr/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.parisnanterre.fr/fr/formations-2026-2027/les-formations/master-lmd-05/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-miage-master-JWQG2CKZ.html",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "paris-nanterre-m1-alternance",
@@ -807,9 +807,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.parisnanterre.fr/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.parisnanterre.fr/fr/formations-2026-2027/les-formations/master-lmd-05/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-miage-master-JWQG2CKZ.html",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "evry-l3-initiale",
@@ -821,9 +821,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.univ-evry.fr/formation/loffre-de-formation/domaines-de-formation/domaine/sciences-technologies-sante/programme/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-516876eb13.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/licence/informatique/l3-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "evry-l3-alternance",
@@ -835,9 +835,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.univ-evry.fr/formation/loffre-de-formation/domaines-de-formation/domaine/sciences-technologies-sante/programme/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-516876eb13.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/licence/informatique/l3-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "evry-m1-initiale",
@@ -849,9 +849,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.univ-evry.fr/formation/loffre-de-formation/domaines-de-formation/domaine/sciences-technologies-sante/programme/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-516876eb13.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage/m1-ingenierie-logicielle-pour-la-science-des-donnees-apprentissage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "evry-m1-alternance",
@@ -863,9 +863,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.univ-evry.fr/formation/loffre-de-formation/domaines-de-formation/domaine/sciences-technologies-sante/programme/methodes-informatiques-appliquees-a-la-gestion-des-entreprises-516876eb13.html",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage/m1-ingenierie-logicielle-pour-la-science-des-donnees-apprentissage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "orsay-l3-initiale",
@@ -877,9 +877,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/licence/informatique/l3-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "orsay-l3-alternance",
@@ -891,9 +891,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/licence/informatique/l3-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "orsay-m1-initiale",
@@ -905,9 +905,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage/m1-informatique-decisionnelle-apprentissage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "orsay-m1-alternance",
@@ -919,9 +919,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://www.universite-paris-saclay.fr/formation/master/methodes-informatiques-appliquees-la-gestion-des-entreprises-miage/m1-informatique-decisionnelle-apprentissage",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "paris-sorbonne-l3-initiale",
@@ -961,7 +961,7 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.pantheonsorbonne.fr/",
+    "lien_officiel": "https://formations.pantheonsorbonne.fr/fr/catalogue-des-formations/master-M/master-miage-KBUNM1QC.html",
     "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
     "date_verification": "2026-12-08"
   },
@@ -975,9 +975,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://miage.pantheonsorbonne.fr/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.pantheonsorbonne.fr/fr/catalogue-des-formations/master-M/master-miage-KBUNM1QC.html",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "rennes-l3-initiale",
@@ -989,9 +989,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.univ-rennes.fr/parcours/licence-mention-informatique-parcours-methodes-informatiques-appliquees-la-gestion-des",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "rennes-l3-alternance",
@@ -1003,7 +1003,7 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
+    "lien_officiel": "https://formations.univ-rennes.fr/parcours/licence-mention-informatique-parcours-methodes-informatiques-appliquees-la-gestion-des",
     "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
     "date_verification": "2026-12-08"
   },
@@ -1017,9 +1017,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.univ-rennes.fr/parcours/master-mention-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage-parcours",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "rennes-m1-alternance",
@@ -1031,9 +1031,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://istic.univ-rennes1.fr/licence-informatique-parcours-miage",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://formations.univ-rennes.fr/parcours/master-mention-methodes-informatiques-appliquees-la-gestion-des-entreprises-miage-parcours",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "toulouse-l3-initiale",
@@ -1045,9 +1045,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.miage.fr/toulouse/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage.ut-capitole.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "toulouse-l3-alternance",
@@ -1059,9 +1059,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.miage.fr/toulouse/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage.ut-capitole.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "toulouse-m1-initiale",
@@ -1073,9 +1073,9 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.miage.fr/toulouse/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage.ut-capitole.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   },
   {
     "id": "toulouse-m1-alternance",
@@ -1087,8 +1087,8 @@
     "ouverture": null,
     "cloture": null,
     "cfa": null,
-    "lien_officiel": "https://www.miage.fr/toulouse/",
-    "source": "Liste officielle du réseau MIAGE (miage.fr)",
-    "date_verification": "2026-12-01"
+    "lien_officiel": "https://miage.ut-capitole.fr/",
+    "source": "Tableau de collecte de l'équipe (mis à jour le 08/12/2026)",
+    "date_verification": "2026-12-08"
   }
 ]
